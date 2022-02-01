@@ -79,8 +79,52 @@ Creates `idInfo_TraversalChain` and `idInfo_TraversalPoint` entities. These func
 8. Click "Generate Traversal Chain"
 
 ### Link Animations
-**Imp**
+#### Imp
 Traversal chains placed on walls/poles should have their coordinates grabbed while facing towards said surface.
 
-**Arachnotron**
+**`wallclimbright`** (`wallclimbleft` is the same, but mirrored)
+* `wcr_climb_right_250_wcr` - Wall climbing to the right, horizontally. Chain multiple of these for continuous wall climbing to the right.
+* `wcr_jump_down_right_250` - Transitioning from a wall climb to the right, to jumping straight down to the floor
+
+**`wallclimb`**
+* `wc_climb_250_wc` - Wall climbing straight up. Chain multiple of these together for continuous climbing upwards.
+* `wc_climb_up_250_to_pch` -  Wall climbing straight up and transitioning to a perch.
+* `wc_climb_up_250_turn_180_to_pch` - Wall climbing straight up and transitioning to a perch, turning 180°.
+* `wc_climb_up_ledge_250` - Wall climb straight up and transition to going up a ledge.
+* `wc_into_wl` - Upwards wall climb into left wall climb.
+* `wc_into_wr` - Upwards wall climb into right wall climb.
+* `wc_jump_back_AAA_wc` - From wall climb, jump back into another wall climb.
+* `wc_jump_back_500` - From wall climb, jump back to flat surface.
+* `wc_jump_back_down_AAA` - From wall climb, jump down to flat surface.
+* `wc_jump_back_down_AAA_for_chain` - Untested
+* `wc_jump_left_down_250` - From wall climb, jump down to the left, to flat surface.
+* `wc_jump_right_down_250` - From wall climb, jump down to the right, to flat surface.
+
+**`wallclimbdown`**
+* `wcd_climb_down45_250_wcd` - Untested
+* `wcd_climb_down_250_wcd` - Wall climb straight down. Chain multiple of these together for continuous climbing downwards.
+* `wcd_hang_down_drop_750` - Downwards wall climb into hanging on wall, then dropping down.
+* `wcd_jump_down_250` - Downward wall climb into a jump down.
+
+**`poleclimb`**
+* `pc_climb_250_pc` - Climbing straight up the pole. Chain multiple of these together for continuous pole climbing.
+* `pc_climb_250_rotate_90_left_pc` - Climbing up the pole, but gradually rotate 90° clockwise.
+* `pc_climb_250_rotate_90_leftb_pc` - Untested
+* `pc_climb_250_rotate_90_right_pc`- Climbing up the pole, but gradually rotate 90° counter-clockwise.
+* `pc_climb_250_rotate_90_rightb_pc` - Untested
+* `pc_climb_250b_pc` - Untested
+* `pc_climb_streetlight_left_to_pch` - Untested
+* `pc_climb_streetlight_right_to_pch` - Untested
+* `pc_into_pl` - Untested
+* `pc_into_pr` - Untested
+* `pc_jump_back_500` - From pole climb, jump back to flat surface.
+* `pc_jump_back_500_down_375` - From pole climb, jump back and down to flat surface.
+* `pc_jump_back_500_to_wc` - From pole climb, jump back into a wall, to a wall climb.
+* `pc_jump_back_down_500` - From pole climb, jump down to a flat surface.
+* `pc_rotate_right_180_pc` - Untested
+
+**`perch`**
+* Entire subweb is untested
+
+#### Arachnotron
 Traversal chains placed on walls should have their coordinates grabbed while facing away from said surface. Traversal Chains placed on ceilings don't have this restriction.
