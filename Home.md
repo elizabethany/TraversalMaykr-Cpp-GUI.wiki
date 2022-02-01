@@ -128,3 +128,26 @@ Traversal chains placed on walls/poles should have their coordinates grabbed whi
 
 #### Arachnotron
 Traversal chains placed on walls should have their coordinates grabbed while facing away from said surface. Traversal Chains placed on ceilings don't have this restriction.
+
+**`ceiling_hangout`**
+* `floor_to_ceiling` - Jump from floor to ceiling.
+* `ceiling_to_floor` - Jump from ceiling to the floor.
+* `ceiling_to_wall_center` - Jump from ceiling to a wall in front.
+* `ceiling_to_wall_left` - Jump from ceiling to a wall on the left.
+* `ceiling_to_wall_right` - Jump from ceiling to a wall on the right.
+
+**`wall_hangout`**
+* `floor_to_wall` - Ignore
+* `wall_to_ceiling` - Ignore
+* `wall_to_floor` - Ignore
+* `custom_wall_left_to_ceiling_90` - From a wall on the left, jump to the ceiling.
+* `custom_wall_center_to_ceiling_90` - From a wall in front, jump to the ceiling.
+* `custom_wall_right_to_ceiling_90` - From a wall on the right, jump to the ceiling.
+* `custom_wall_left_to_floor_90` - From a wall on the left, jump to the floor.
+* `custom_wall_center_to_floor_90` - From a wall in front, jump to the floor.
+* `custom_wall_right_to_floor_90` - From a wall on the right, jump to the floor.
+* `custom_floor_to_wall_left_90` - From the floor, jump to a wall on the left.
+* `custom_floor_to_wall_center_90` - From the floor, jump to a wall in front.
+* `custom_floor_to_wall_right_90` - From the floor, jump to a wall on the right.
+
+Animations with the prefix `custom_`, need a modified animWeb decl to work. The vanilla `wall_hangout` subWebs having multiple animations, using scalars to determine the directional animation to use. I don't know of a way to specify scalars at this time.
