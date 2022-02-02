@@ -25,6 +25,7 @@ Generally, there are no hard restrictions for what animation to use where, as th
 	* However, you can still use a `jump_forward_500` animation in this scenario
 * Horizontal delta is +6, vertical delta is -20; jumping down a ledge
 	* You would still use a `ledge_down` animation here, even if there is a notable amount of horizontal travel
+
 The main exception to all this, is if the animation goes in the opposite direction of the traversal, such as a `rail_down` animation being used to go up a ledge. In this scenario, the traversal entity would not work.
 
 ## Monster Type Selection
