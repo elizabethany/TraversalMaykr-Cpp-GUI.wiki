@@ -64,7 +64,7 @@ Traversal chains placed on walls/poles should have their coordinates grabbed whi
 * `pc_jump_back_down_500` - From pole climb, jump down to a flat surface.
 * `pc_rotate_right_180_pc` - Untested
 
-### `perch
+### `perch`
 * Untested
 
 ## Arachnotron
