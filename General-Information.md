@@ -1,5 +1,3 @@
-# General Information
-
 ## Entity Number/Name
 The Traversal Info tab requires you to enter a number of the entity. This number is padded to 6 decimal places, and appended to the entity name. For example, creating traversal info for an Imp with the entity number 13, generate an entity named `mod_info_traversal_000013_imp`. This number is automatically incremented by 1 after each entity generated. If no number is given, then it will be automatically set to 0. Since `idTraversalInfo` are small self contained entities, that are generated in bulk (sometimes in the hundreds, if not a thousand, when accounting for all demons types + reciprocal traversals), an incrementing number is the easiest way to uniquely name them.
 
